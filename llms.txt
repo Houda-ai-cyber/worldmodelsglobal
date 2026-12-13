@@ -1,0 +1,18 @@
+# World Models Global
+
+> World Models Global is the umbrella home for world models in AI: plain-language learning material, a free from-scratch course, and in-person events across Europe. Founded by Houda Abouelhouda.
+
+A world model is an AI system that learns how its environment works and predicts what happens next, so an agent can plan by imagining the result of an action before taking it. Examples: Dreamer, MuZero, JEPA, Genie 3.
+
+## Learn
+- What is a world model?: https://worldmodelsstockholm.se/learn/what-is-a-world-model/
+- Genie 3, explained: https://worldmodelsstockholm.se/learn/genie-3-explained/
+- World models from scratch (20-module course, on demand: join the list on worldmodelsglobal.com): https://worldmodelsstockholm.se/learn/world-models-from-scratch/
+
+## World tour (in-person evenings)
+- Europe, Dec 2026: Stockholm 18 Dec, Copenhagen 22 Dec, Amsterdam 23 Dec, Paris 29 Dec, London next: https://worldmodelseurope.eu/
+- 2027: New York, Ottawa, Dubai, Abu Dhabi (dates to be announced): https://luma.com/worldmodels-europe
+
+## Sites
+- Stockholm: https://worldmodelsstockholm.se/
+- Europe: https://worldmodelseurope.eu/
